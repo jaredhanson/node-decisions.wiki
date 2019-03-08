@@ -1,6 +1,6 @@
 #### Build
 
-- [![Travis CI](https://img.shields.io/travis/jaredhanson/node-decisions.svg?label=Travis%20CI&logo=travis)](https://travis-ci.org/jaredhanson/node-decisions)
+> [![Travis CI](https://img.shields.io/travis/jaredhanson/node-decisions.svg?label=Travis%20CI&logo=travis)](https://travis-ci.org/jaredhanson/node-decisions)
 
 
 #### Coverage
