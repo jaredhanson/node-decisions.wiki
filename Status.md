@@ -5,5 +5,5 @@
 
 #### Coverage
 
-> [![Codecov](https://img.shields.io/codecov/github/jaredhanson/node-decisions.svg?label=Codecov)](https://codecov.io/gh/jaredhanson/node-decisions)
+> [![Codecov](https://img.shields.io/codecov/c/github/jaredhanson/node-decisions.svg?label=Codecov)](https://codecov.io/gh/jaredhanson/node-decisions)
 > [![Coveralls](https://img.shields.io/coveralls/jaredhanson/node-decisions.svg?label=Coveralls)](https://coveralls.io/github/jaredhanson/node-decisions)
